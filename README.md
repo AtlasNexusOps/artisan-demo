@@ -73,9 +73,9 @@ Relance J+3 si pas de réponse
 
 ## 💰 Modèle économique
 
-- **Forfait refonte : 300 €** par site
-- **Maintenance : 50 €/mois** (hébergement, mises à jour, support)
-- Objectif : 3-4 clients récurrents = 150-200 €/mois passif
+- **Forfait refonte : 50 €** par site
+- **Maintenance : 10 €/mois** (hébergement, mises à jour, support)
+- Objectif : volume — 10 clients = 500 € setup + 100 €/mois récurrent
 
 ---
 
